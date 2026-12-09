@@ -90,7 +90,7 @@ new,,,Wizard,All of the Hunter characters are dead OR 3 Neutral characters are d
  - Discard a Black card to deal 2 damage to any player, OR 
  - Discard a White card to heal 1 damage for any player",,,,
 castlevania2,,,Armor Knight,Survive with at most 1 other character,Heavy Armour,All damage to you is reduced by 2.,,,,
-castlevania2,,,Bomb Knight,Everyone has 7+ damage when the game ends,Bomberknight,"When a single use card is used, you may deal 2 damage to either the user or the target.",,,,
+castlevania2,,,Bomb Knight,Everyone has 7+ damage when the game ends,Bomberknight,"When an Event card is used, you may deal 2 damage to either the user or the target.",,,,
 castlevania2,,,Cerberus,"Die first, or 
  The player to heal you most recently wins",Guard dog of Hell,"When you are at Underworld Gate, your attacks do 1d4+1 damage.",,,,
 castlevania2,,,Dullahan,"Kill a Shadow Or Hunter with 13+ HP or 
@@ -125,13 +125,13 @@ buscemi,,,Bowler,Die first or be the only surviving Neutral,"Donnie, you're out 
 buscemi,,,Conjurer,"Kill a character with 13+ HP or 
  You and your [color=red]Bloated [color=red]Corpse get 2 total kills and you survive",Summon Bloated Corpse,"[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game) When you kill a character, they respawn as a C Neutral with 7 damage and no Special Ability and the Win Condition ""Conjurer wins""",,,,
 buscemi,,,Diamond Thief,"Move to the Cemetery or Erstwhile Altar while having at least 2 of: [color=black;limegreen]Handgun, [color=white;green]Brooch, [color=white;green]Talisman",Quick Thinking,"Reveal when you get any of the cards in your Win Condition.  When you draw [color=black;cornflowerblue]Moody [color=black;cornflowerblue]Goblin, draw another card from any deck",,,,
-buscemi,,,Edelweiss,All Shadows are dead,Balm,"When you are targeted by a [color=black;lightgray]Black single use card 
+buscemi,,,Edelweiss,All Shadows are dead,Balm,"When you are targeted by a [color=black;lightgray]Black Event card 
  Deal 1d4 damage to someone",,,,
 buscemi,,,Father,All Shadows are dead,Holy Rod,"When you attack, if the target is a Hunter, they heal for the damage dealt",,,,
 buscemi,,,Gangster,All Shadows are dead,Strength in numbers,"If you share a Location with a Hunter, you can Steal an Equipment from anyone in your Attack Range",,,,
 buscemi,,,Urgh?,All Hunters are dead or 3 Neutrals are dead,Is this right?,"If a [color=limegreen;green]Green card asks for Equipment, it affects you, otherwise nothing happens.  You do this without revealing. 
  [color=white;dimgray](Start [color=white;dimgray]of [color=white;dimgray]turn) If you have no Equipment, heal 1.",,,,
-buscemi,,,Vig,All Hunters are dead or 3 Neutrals are dead,It'll cost you,Players must take 1 damage to draw a Green card,,,,
+buscemi,,,Vig,All Hunters are dead or 3 Neutrals are dead,It'll cost you,Players must take 1 damage to draw a [color=limegreen;green]Green card,,,,
 buscemi,,,Waiter,All Hunters are dead or 3 Neutrals are dead,What'll you have,"Instead of resolving a Location card, you may choose to take an Equipment from one character and give it to another",,,,
 rickandmorty,Sleepy Gary,,Amnestic,You win if a Shadow or Hunter is killed by a member of their own faction.,False Memories,"When an attack is declared, you may force the attacker to choose a new target (the attack the proceeds as normal). Once per turn, if a character chooses to end their turn without attacking, you may force them to attack.",Active/Passive,,,
 rickandmorty,Worm Jerry,,Baby,You win if you are killed by damage from something other than an attack.,Too Pathetic to Be a Threat,"You may reveal to cancel damage you would receive from an attack. While revealed, your win condition becomes ""You win if you are the only character alive"", and no other characters can win while you alive. Other characters cannot attack you if they have Equipment cards.",Passive,,,
@@ -185,7 +185,7 @@ noita,,,Alchemist,Survive,Entropic Shield,"[color=white;dimgray](Once [color=whi
 noita,,,Boulder,Survive with at most 1 other character,Sturdy,[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game) Play an Event card from the discard for each dead character.,,,,
 noita,,,Coward,"Die first, or survive with the least damage",Summon Ally,"[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game, [color=white;dimgray]Refresh [color=white;dimgray]when [color=white;royalblue]Holy [color=white;royalblue]Water [color=white;dimgray]is [color=white;dimgray]used) Move someone to a Location.  They may then attack.",,,,
 noita,,,Dragon,Survive with the highest HP and least damage,Chomp,[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game) Move someone's damage marker to your position.,,,,
-noita,,,Eye,All Shadows are dead,Polymorph,[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game) Two target characters swap Special Abilities.,,,,
+noita,,,Eye,All Shadows are dead,Polymorph,[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game) Two target characters gain the Special Ability: [color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game) Swap abilities with the other target.,,,,
 noita,,,Friend,All Shadows are dead,Zoom,"[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game, [color=white;dimgray]Start [color=white;dimgray]of [color=white;dimgray]turn) You and any other characters move to a Location of your choice. 
  You can lie on [color=white;green]Green cards.  You don't reveal to do this.",,,,
 noita,,,Gate,All Shadows are dead,Contact Damage,"When someone attacks you, they take 1 damage first.",,,,
@@ -248,15 +248,15 @@ robots,,,Voltron,All of the Hunter characters are dead OR 3 Neutral characters a
 robots,,,Wall-E,All of the Hunter characters are dead OR 3 Neutral characters are dead.,Recycling,"At the start of your turn, you may discard an Equipment card and draw from the deck of the same color.",,,,
 list,,,Abdominal Snowman,Survive with the most damage,Frozen Wrath,"When you would take lethal damage, search the discard for [color=white;royalblue]Wrath.  If you find it, discard it, deal 4 damage to all characters, then place your damage marker at 6",,,,
 list,,,Bitch Doctor,Only 1 character of each faction survives,"Try again, Bitch","[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]round)  When you are at Weird Woods or Hermit's Cabin, you may force a reroll",,,,
-list,,,Car Man Sam Diego,Your Stashed card is drawn,Always have a head stash,"[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game) When you draw a card, shuffle (Stash) it into any deck.",,,,
-list,,,Dangergrouse,Survive with at most 1 other character,Long range support,"Reveal when a character dies.  When a character dies, roll for Location and deal 1d6 damage to characters at that Location",,,,
+list,,,Car Man Sam Diego,Your Stashed card is drawn while you are alive,Always have a head stash,"[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game) When you draw a card, shuffle (Stash) it into any other deck.",,,,
+list,,,Dangergrouse,Survive with at most 1 other character,Long range support,"Reveal when a character dies.  When a character dies, roll for Location and deal 1d6 damage to characters at that Location, unless you roll 7, in which case everyone takes 1 damage.",,,,
 list,,,Exacto Knight,All Shadows are dead,Exacting Detail,"When attacking, you may add or subtract 1 damage. When attacking, if you deal the exact amount of damage needed to kill your target, take all of their Equipment and take another turn",,,,
-list,,,Full Monty Cristo,All Shadows are dead,"Salivation, delivered","[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game, [color=white;dimgray]refreshes [color=white;dimgray]when [color=white;dimgray]Wrath [color=white;dimgray]is [color=white;dimgray]discarded) Redirect a single use card to a different target.",,,,
+list,,,Full Monty Cristo,All Shadows are dead,"Salivation, delivered","[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game, [color=white;dimgray]refreshes [color=white;dimgray]when [color=white;dimgray]Wrath [color=white;dimgray]is [color=white;dimgray]discarded) Redirect an Event card to a different target.",,,,
 list,,,Gorgonzilla,All Shadows are dead,Supreme Saga,"While you are the only character with 13+ HP, you may add 2 damage to your attacks",,,,
 list,,,Unitard,All Hunters are dead or 3 Neutrals are dead,Where the action is,"[color=white;dimgray](Start [color=white;dimgray]of [color=white;dimgray]turn) Instead of rolling for movement, you may move to the most populous Location (you choose if tied, this excludes your current Location)",,,,
 list,,,Vince-able,All Hunters are dead or 3 Neutrals are dead,Gaslighting isn't real,"[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]turn) You may take 2 damage and change 1 word on an Equipment card you control or a card drawn by or targeting you. You do not reveal to do this to [color=green]Green cards. 
  Words revert to normal at the start of your turn.",,,,
-list,,,Wes Turn,All Hunters are dead or 3 Neutrals are dead,"Pardon me, places to be",[color=white;dimgray](Twice [color=white;dimgray]per [color=white;dimgray]game) You may interrupt another player's turn and take a turn.,,,,
+list,,,Wes Turn,All Hunters are dead or 3 Neutrals are dead,"Pardon me, places to be","[color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game, [color=white;dimgray]refresh [color=white;dimgray]when [color=white;dimgray]someone [color=white;dimgray]full [color=white;dimgray]heals) You may interrupt another player's turn and take a turn.",,,,
 noita2,,,Anger Spirit,Everyone has 7+ damage,Berserk Aura,All damage +1,,,,
 noita2,,,Bloom,"Die first, or survive with at most 1 other character",Growth,Your attacks deal 1d4 damage.  Heal 1 when you land on Hermit's Cabin or Erstwhile Altar.,,,,
 noita2,,,Connoisseur,"Possess [color=white;green]Spear, [color=black;limegreen]Handgun, and [color=black;limegreen]Machine [color=black;limegreen]Gun",Summon Taikasauva,"Reveal when you have any of your Win Condition cards. 
@@ -537,7 +537,7 @@ robots2,,,Victor,All Hunters are dead or 3 Neutrals are dead,Gambit,"When an att
 robots2,,,Winner,All Hunters are dead or 3 Neutrals are dead,Countermeasures,"When an attack damages you, deal 1 damage to everyone at your Location",,,,
 scp,SCP-055,,Antimeme,You win if you have the least damage (you may tie) OR you die first.,[REDACTED],"You may not reveal yourself until you die, and you must respond to all Green cards with ""nothing happens"" (you do not reveal to do this). If you die, your damage is 8 for the purposes of your win condition.",Passive,,,
 scp,SCP-096,,Bashful,You win if every character who has seen your character card is dead at the end of the game.,No Witnesses,"When someone gives you a Green card, instead of its usual effect, show them your character card. 
- If you would receive fatal damage, reveal and fully heal. Your win condition becomes ""You win if you are the only character alive. No one else can win while you are alive.""",Passive,,,
+ [color=white;dimgray](Once [color=white;dimgray]per [color=white;dimgray]game) If you would receive fatal damage, reveal and fully heal. Your win condition becomes ""You win if you are the only character alive. No one else can win while you are alive.""",Passive,,,
 scp,SCP-294,,Coffee Machine,You win if you are alive at the end of the game with three or more Vendables and/or Equipment cards.,Order Anything,"You may draw Black or White cards as Vendables. These are kept face-down and separate from your Equipment cards. When an attack is declared against you, the attacker may choose a Vendable; you may give them the Vendable to avoid the attack.",Active/Passive,Vendable,"We're questioning whether Vendables should be kept face-up or face-down. I think it'll be a nerf to Coffee Machine if they're kept face-up, and that'll entice other players to go after the cards.",
 scp,D-Class Personnel,,D-Class,You win if you are alive at the end of the game with at most one other character.,Stolen Identity,"Once per game, when you kill a character, you may gain their win condition.",Active,,,
 scp,SCP-166,,Epon Clef,All of the Shadow characters are dead.,Nature's Blessing,"You may draw 2 White cards when visiting the Church. 
@@ -546,7 +546,7 @@ scp,James Aaron Siegel,,Founder,All of the Shadow characters are dead.,Reality A
 scp,,,Glassy,All of the Shadow characters are dead.,The Martyr,"When a Shadow declares an attack and you are in range, you may force them to attack you. If you are killed by a Hunter, they may search the White deck for [color=white;royalblue]Advent and use it immediately.",Active/Passive,,,
 scp,SCP-682,,Unkillable,All of the Hunter characters are dead OR 3 Neutral characters are dead.,Hard to Destroy,"When you die, set your damage to 14. While dead, remove 1 damage at the start of your turn. You revive once you are below fatal damage. 
  
- After reviving, you become immune to the same type of damage that last killed you. (You are only immune to one type of damage at a time. Examples of damage include: attacks, single-use Black cards, Weird Woods, and special abilities.)",Passive,,,
+ After reviving, you become immune to the same type of damage that last killed you. (You are only immune to one type of damage at a time. Examples of damage include: attacks, Event cards, Weird Woods, and special abilities.)",Passive,,,
 scp,SCP-106,,Vanisher,All of the Hunter characters are dead OR 3 Neutral characters are dead.,Abduction,"At the start of your turn, you may remove a character at your location from the board. They are considered in your attack range this turn. They may move normally at the start of their next turn.",Active,,,
 scp,SCP-173,,Watched,All of the Hunter characters are dead OR 3 Neutral characters are dead.,Don't Blink,"Once per turn, if you move to a location with no other characters, you may move again. 
  You cannot attack if there is more than one other character at your location.",Active,,,
